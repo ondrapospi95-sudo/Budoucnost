@@ -2,8 +2,6 @@
 Mnou vytvořeý fiktivní vesmír Budoucnost se třemi fázemi: Soustava, Rameno Orionu a Galaxie 
 # SOUSTAVA
 
-## Dokumentace
-
 ### Základní dokumenty
 
 - [Budoucnost 1 – Soustava](Soustava/Budoucnost%201%20-%20Soustava.docx)
